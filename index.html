@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ritik Agrahari | Portfolio</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:"Poppins",sans-serif;line-height:1.6;background:#f4f6f8;color:#333;}
+    a{text-decoration:none;color:inherit;}
+
+    /* Navbar */
+    header{
+      position:fixed;top:0;left:0;width:100%;background:#0b0c10;color:#fff;
+      display:flex;justify-content:space-between;align-items:center;
+      padding:15px 40px;z-index:1000;
+    }
+    header h1{font-size:1.5rem;}
+    nav a{margin:0 15px;font-weight:500;color:#fff;transition:.3s;}
+    nav a:hover{color:#1abc9c;}
+
+    /* Hero */
+    .hero{
+      height:100vh;
+      display:flex;flex-direction:column;justify-content:center;align-items:center;
+      background:linear-gradient(rgba(11,12,16,0.85),rgba(11,12,16,0.85)),
+                 url('https://source.unsplash.com/1600x900/?frontend,developer') center/cover no-repeat;
+      color:#fff;text-align:center;padding:0 20px;
+    }
+    .hero h2{font-size:2.8rem;font-weight:700;margin-bottom:15px;text-shadow:2px 2px 5px rgba(0,0,0,0.6);}
+    .hero h3{font-size:1.5rem;font-weight:400;color:#1abc9c;margin-bottom:20px;text-shadow:1px 1px 4px rgba(0,0,0,0.7);}
+    .hero p{font-size:1.1rem;max-width:600px;margin:auto;color:#ddd;}
+    .btn{
+      margin-top:25px;padding:12px 30px;
+      background:linear-gradient(45deg,#1abc9c,#16a085);color:#fff;
+      border-radius:30px;font-weight:bold;transition:.3s;
+      box-shadow:0 4px 15px rgba(0,0,0,0.2);
+    }
+    .btn:hover{background:linear-gradient(45deg,#16a085,#0e6655);transform:scale(1.05);}
+
+    /* Sections */
+    section{padding:80px 20px;max-width:1100px;margin:auto;}
+    h2{text-align:center;font-size:2.3rem;margin-bottom:40px;color:#0b0c10;}
+
+    /* About */
+    .about p{max-width:800px;margin:auto;text-align:center;font-size:1.1rem;}
+
+    /* Skills */
+    .skills-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+    .skill-card{
+      background:#fff;padding:20px;border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);text-align:center;transition:.3s;
+    }
+    .skill-card:hover{transform:translateY(-5px);}
+
+    /* Education */
+    .edu-list{list-style:none;text-align:center;font-size:1.1rem;line-height:1.8;}
+    .edu-list li{
+      margin:25px 0;background:#fff;padding:20px;border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:transform .3s;
+    }
+    .edu-list li:hover{transform:translateY(-5px);}
+    .edu-list strong{font-size:1.2rem;color:#0b0c10;}
+    .edu-list em{color:#1abc9c;font-style:normal;font-weight:500;}
+
+    /* Projects */
+    .projects-grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;
+    }
+    .project-card{
+      background:#fff;padding:20px;border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);position:relative;overflow:hidden;
+      transition:transform .3s;
+    }
+    .project-card:hover{transform:translateY(-5px);}
+    .project-card img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:15px;transition:transform .4s;}
+    .project-card:hover img{transform:scale(1.1);}
+    .project-card h3{margin-bottom:10px;}
+    .project-card a{color:#1abc9c;font-weight:bold;}
+
+    /* Contact */
+    .contact ul{list-style:none;text-align:center;}
+    .contact li{margin:10px 0;}
+
+    /* Footer */
+    footer{background:linear-gradient(90deg,#0b0c10,#1c1e22);color:#fff;text-align:center;padding:20px;margin-top:50px;}
+
+    html{scroll-behavior:smooth;}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>Ritik Agrahari</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <h2>Hi, I'm Ritik Agrahari 👋</h2>
+    <h3>Frontend Developer | Problem Solver | Tech Enthusiast</h3>
+    <p>I am a passionate Frontend Developer who loves creating responsive, user-friendly, and visually appealing web applications.</p>
+    <a href="#projects" class="btn">Explore My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      With a strong foundation in programming, databases, and networking, I specialize in building modern and responsive websites.  
+      My goal is to craft intuitive digital experiences that blend clean code with creative design.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill-card"><strong>Languages:</strong> Java, C</div>
+      <div class="skill-card"><strong>Web:</strong> HTML, CSS, JavaScript</div>
+      <div class="skill-card"><strong>Databases:</strong> MySQL, MongoDB</div>
+      <div class="skill-card"><strong>Concepts:</strong> DSA, OOP, OS, DBMS</div>
+      <div class="skill-card"><strong>Networking:</strong> OSI/TCP-IP, Routing, Switching</div>
+      <div class="skill-card"><strong>Other:</strong> Debugging, Problem Solving, Teamwork</div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="edu-list">
+      <li>
+        <strong>Master of Computer Applications (MCA)</strong><br>
+        Mahatma Gandhi Kashi Vidyapith University<br>
+        <em>2023 – 2025</em>
+      </li>
+      <li>
+        <strong>Bachelor of Science (B.Sc) in Mathematics</strong><br>
+        Mahatma Gandhi Kashi Vidyapith University<br>
+        <em>2019 – 2022</em>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://wallpapers.com/images/hd/green-snake-game-character-bqvxt2p5oibadgqn.jpg" alt="Snake Game">
+        <h3><a href="https://github.com/Ritik7769/Snake-Game" target="_blank">Snake Game</a></h3>
+        <p>A classic arcade-style snake game built with JavaScript, focusing on DOM manipulation and event handling.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://www.amitree.com/wp-content/uploads/2021/08/the-pros-and-cons-of-paper-to-do-lists.jpeg" alt="Daily Task Manager">
+        <h3><a href="https://github.com/Ritik7769/Daily-Task-Manager" target="_blank">Daily Task Manager</a></h3>
+        <p>Web app to manage daily tasks with add, edit, delete, and status tracking features.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://i.redd.it/6rg5nkdoxhwc1.jpeg" alt="Smart Calculator">
+        <h3><a href="https://github.com/Ritik7769/Smart-Calculator" target="_blank">Smart Calculator</a></h3>
+        <p>A responsive calculator with support for basic arithmetic, styled with modern UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>📞 Phone: 8353986904</li>
+      <li>📧 Email: <a href="mailto:aagrahariritik@gmail.com">aagrahariritik@gmail.com</a></li>
+      <li>💻 GitHub: <a href="https://github.com/Ritik7769" target="_blank">github.com/Ritik7769</a></li>
+      <li>🔗 LinkedIn: <a href="https://www.linkedin.com/in/ritik-agrahari-144b672a2" target="_blank">LinkedIn Profile</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Ritik Agrahari | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
